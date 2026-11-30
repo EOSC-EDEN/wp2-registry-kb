@@ -1,0 +1,75 @@
+@prefix cpp: <https://w3id.org/cppv/> .
+@prefix edenkb: <https://w3id.org/eosc-eden/kb#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix servicetype: <https://w3id.org/eosc-eden/kb/service-types#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+# A harvested service has a type when its dct:conformsTo is the specification
+# of that type. The CPPs are those the specification names in its Core
+# Preservation Processes section.
+<https://w3id.org/eosc-eden/kb/service-types>
+    a skos:ConceptScheme ;
+    skos:prefLabel "EOSC EDEN service types" ;
+    skos:definition "Types of the preservation services developed in EOSC EDEN." .
+
+servicetype:file-format-identification
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "File Format Identification Service" ;
+    skos:definition "Identifies the format, version and profile of a file from its internal structure and maps it to registry identifiers such as PRONOM, MIME and Wikidata." ;
+    rdfs:isDefinedBy <https://github.com/EOSC-EDEN/eden-ffis/blob/main/docs/specification.md> ;
+    foaf:page <https://github.com/EOSC-EDEN/eden-ffis> ;
+    edenkb:cpp cpp:008 .
+
+servicetype:metadata-extraction
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "Metadata Extraction Service" ;
+    skos:definition "Extracts technical metadata from a file with extraction tools chosen by its format and returns it in a standardised form." ;
+    rdfs:isDefinedBy <https://github.com/EOSC-EDEN/metadata-extraction-service/blob/main/docs/specification.md> ;
+    foaf:page <https://github.com/EOSC-EDEN/metadata-extraction-service> ;
+    edenkb:cpp cpp:008, cpp:009, cpp:010, cpp:014, cpp:019, cpp:021, cpp:022, cpp:023, cpp:026, cpp:027, cpp:028, cpp:029 .
+
+servicetype:metadata-transformation
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "Metadata Transformation Service" ;
+    skos:definition "Transforms metadata between metadata schemas, schema versions and serialisation formats by applying managed crosswalks." ;
+    rdfs:isDefinedBy <https://github.com/EOSC-EDEN/metadata-transformation-service/blob/main/docs/specification.md> ;
+    foaf:page <https://github.com/EOSC-EDEN/metadata-transformation-service> ;
+    edenkb:cpp cpp:016, cpp:019, cpp:024 .
+
+servicetype:policy-classification
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "Policy Extraction and Classification Service" ;
+    skos:definition "Discovers, extracts and classifies policy information from repository and service websites and maps it to a policy ontology." ;
+    rdfs:isDefinedBy <https://github.com/EOSC-EDEN/wp2-policy-classification-service/blob/main/POLICY-EXTRACTION-AND-CLASSIFICATION-SERVICE-SPECIFICATION-001.md> ;
+    foaf:page <https://github.com/EOSC-EDEN/wp2-policy-classification-service> ;
+    edenkb:cpp cpp:017, cpp:020, cpp:024, cpp:025, cpp:029 .
+
+servicetype:data-quality
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "Data Quality Checker Service" ;
+    skos:definition "Assesses the quality of ingested data periodically against data quality indicators defined by WP1." ;
+    rdfs:isDefinedBy <https://github.com/EOSC-EDEN/wp2-data-quality-service/blob/main/docs/specification.md> ;
+    foaf:page <https://github.com/EOSC-EDEN/wp2-data-quality-service> ;
+    edenkb:cpp cpp:019 .
+
+servicetype:license-facade
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "License Facade Service" ;
+    skos:definition "Resolves licence identifiers to licence metadata in machine-readable and HTML form and links to the original licence text." ;
+    foaf:page <https://github.com/EOSC-EDEN/license-facade-service> .
+
+servicetype:sip2aip-factory
+    a skos:Concept ;
+    skos:inScheme <https://w3id.org/eosc-eden/kb/service-types> ;
+    skos:prefLabel "SIP2AIP Factory" ;
+    skos:definition "Transforms a Submission Information Package into an Archival Information Package that follows a selected set of specifications." ;
+    rdfs:isDefinedBy <https://github.com/EOSC-EDEN/sip2aip-factory/blob/main/docs/specification.md> ;
+    foaf:page <https://github.com/EOSC-EDEN/sip2aip-factory> ;
+    edenkb:cpp cpp:002, cpp:007, cpp:008, cpp:009, cpp:010, cpp:019, cpp:026, cpp:028, cpp:029 .

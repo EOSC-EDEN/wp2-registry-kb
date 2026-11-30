@@ -42,3 +42,10 @@ edenkb:sourcePattern
     rdfs:comment "A SPARQL group graph pattern that finds the attribute's value in harvested data. It uses ?repository for the repository and binds ?value; the attribute is present for a repository when the pattern has a solution." ;
     rdfs:domain skos:Concept ;
     rdfs:range xsd:string .
+
+edenkb:cpp
+    a rdf:Property ;
+    rdfs:label "core preservation process" ;
+    rdfs:comment "A Core Preservation Process from https://w3id.org/cppv that the service type relates to." ;
+    rdfs:domain skos:Concept ;
+    rdfs:range skos:Concept .
