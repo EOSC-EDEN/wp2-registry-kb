@@ -1,0 +1,47 @@
+site_name: EDEN Registry
+site_description: Documentation of the EOSC EDEN Registry.
+site_url: https://eosc-eden.github.io/wp2-registry-kb/
+repo_url: https://github.com/EOSC-EDEN/wp2-registry-kb
+docs_dir: docs
+exclude_docs: |
+  requirements.txt
+
+plugins:
+  - search
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+
+validation:
+  nav:
+    omitted_files: warn
+  links:
+    not_found: warn
+    anchors: warn
+
+nav:
+  - Home: index.md
+  - Tutorials:
+      - Find a repository: tutorials/find-a-repository.md
+  - How-to guides:
+      - Create a FAIRiCat linkset: how-to/create-linkset.md
+      - Load the knowledge base into Fuseki: how-to/load-knowledge-base.md
+  - Reference:
+      - Knowledge base files: reference/knowledge-base.md
+  - Explanation:
+      - How the registry works: explanation/architecture.md
