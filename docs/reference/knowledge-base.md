@@ -9,6 +9,8 @@ The knowledge base is kept in [EOSC-EDEN/wp2-registry-kb](https://github.com/EOS
 | `kb/profiles/drawg.ttl` | `eden://kb/definitions` | The RDA Common Descriptive Attributes profile and its properties |
 | `kb/profiles/fidelis-network.ttl` | `eden://kb/definitions` | The FIDELIS network profile and its properties |
 | `kb/service-types.ttl` | `eden://kb/definitions` | The EOSC EDEN service types, with their specifications and Core Preservation Processes |
+| `kb/trsp-service-types.ttl` | `eden://kb/definitions` | The TRSP service types the EOSC EDEN services use, copied from the TRSP service type vocabulary |
+| `services/eden-services.ttl` | `eden://kb/services/eden-services` | The EOSC EDEN services |
 | `memberships/fidelis-network.ttl` | `eden://kb/memberships/fidelis-network` | Repositories assigned to the FIDELIS network profile |
 
 ## Schema
@@ -21,6 +23,7 @@ The knowledge base is kept in [EOSC-EDEN/wp2-registry-kb](https://github.com/EOS
 | `edenkb:minimumCoverage` | Property | The share of a profile's properties, from 0 to 1, that a repository needs to conform to the profile |
 | `edenkb:mandatory` | Property | True when a repository must have the property to conform to the profile |
 | `edenkb:sourcePattern` | Property | A SPARQL pattern that finds an attribute's value in harvested data |
+| `edenkb:EdenService` | Class | A `dcat:DataService` developed in EOSC EDEN |
 | `edenkb:cpp` | Property | A [Core Preservation Process](https://w3id.org/cppv) that a service type relates to |
 
 A profile property points to its attribute with `skos:exactMatch` or `skos:closeMatch`.
@@ -28,3 +31,17 @@ A profile property points to its attribute with `skos:exactMatch` or `skos:close
 ## Service types
 
 `kb/service-types.ttl` is the SKOS concept scheme `https://w3id.org/eosc-eden/kb/service-types`. Each service type gives its name with `skos:prefLabel`, its specification with `rdfs:isDefinedBy`, its source repository with `foaf:page` and its Core Preservation Processes with `edenkb:cpp`.
+
+## EOSC EDEN services
+
+`services/eden-services.ttl` describes the services developed in EOSC EDEN, each as a `dcat:DataService` and an `edenkb:EdenService` with the IRI `https://w3id.org/eosc-eden/kb/services#<name>`. The registry search shows these services as their own category. A service type classifies a harvested service endpoint; a service entry describes the EDEN service itself.
+
+| Property | Content |
+|---|---|
+| `dct:title` | The name of the service |
+| `dct:description` | What the service does |
+| `dct:type` | Its EOSC EDEN service type from `kb/service-types.ttl` and its TRSP service types from `kb/trsp-service-types.ttl` |
+| `foaf:page` | The documentation site, when the service has one |
+| `schema:codeRepository` | The source repository |
+
+An entry has no endpoint URL: deployments change, and the registry lists only links that stay stable. To add or remove a service, add or delete its entry in `services/eden-services.ttl`.

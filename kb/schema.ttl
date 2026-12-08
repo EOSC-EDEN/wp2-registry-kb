@@ -1,3 +1,4 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
 @prefix edenkb: <https://w3id.org/eosc-eden/kb#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -49,3 +50,9 @@ edenkb:cpp
     rdfs:comment "A Core Preservation Process from https://w3id.org/cppv that the service type relates to." ;
     rdfs:domain skos:Concept ;
     rdfs:range skos:Concept .
+
+edenkb:EdenService
+    a rdfs:Class ;
+    rdfs:subClassOf dcat:DataService ;
+    rdfs:label "EOSC EDEN service" ;
+    rdfs:comment "A service developed in EOSC EDEN. It names its service types with dct:type." .

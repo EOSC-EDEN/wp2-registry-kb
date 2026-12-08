@@ -1,0 +1,37 @@
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix trsp: <https://w3id.org/trsp/> .
+
+# The service types of the TRSP service type vocabulary (v0.3) that the
+# entries in services/ use, copied from model/vocabs/attr/service-type.ttl in
+# https://github.com/wimhugo/kb-attributes-eden-fidelis-trsp.
+
+trsp:typeFileFormatIdentification
+    a skos:Concept ;
+    skos:inScheme trsp:typeService ;
+    skos:prefLabel "File Format Identification" ;
+    skos:definition "Identification of the format or technical type of a digital file." .
+
+trsp:typeAssessment
+    a skos:Concept ;
+    skos:inScheme trsp:typeService ;
+    skos:prefLabel "Assessment or Validation" ;
+    skos:definition "Assessment, testing, or validation of a resource or service against defined criteria, requirements, or quality expectations." .
+
+trsp:typeFAIRAssessment
+    a skos:Concept ;
+    skos:inScheme trsp:typeService ;
+    skos:prefLabel "FAIR Assessment" ;
+    skos:definition "Assessment of a digital resource, repository, or service against FAIR-related criteria or indicators." ;
+    skos:broader trsp:typeAssessment .
+
+trsp:typeMetadataTransformation
+    a skos:Concept ;
+    skos:inScheme trsp:typeService ;
+    skos:prefLabel "Metadata Transformation or Crosswalk" ;
+    skos:definition "Transformation or mapping of metadata from one schema, profile, representation, or vocabulary to another." .
+
+trsp:typePolicyLicenceRegistry
+    a skos:Concept ;
+    skos:inScheme trsp:typeService ;
+    skos:prefLabel "Policy and Licence Registries" ;
+    skos:definition "A type of registry services characterised by policy and licence registries in the context of research infrastructure services." .

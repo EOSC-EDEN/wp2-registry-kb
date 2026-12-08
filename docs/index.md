@@ -9,7 +9,7 @@ The registry runs at <https://eden-registry.vm.fedcloud.eu>.
 | Component | Purpose | Source |
 |-----------|---------|--------|
 | Registry website | Search, record pages and the FAIRiCat LinkSet editor | [DANS-KNAW/dans-frontend-framework](https://github.com/DANS-KNAW/dans-frontend-framework), app `apps/eden` |
-| Knowledge base | Attributes, profiles, memberships and EDEN service types as RDF | [EOSC-EDEN/wp2-registry-kb](https://github.com/EOSC-EDEN/wp2-registry-kb) |
+| Knowledge base | Attributes, profiles, memberships, EDEN service types and EDEN services as RDF | [EOSC-EDEN/wp2-registry-kb](https://github.com/EOSC-EDEN/wp2-registry-kb) |
 | Repository harvester | Collects and harmonises repository and service descriptions | [EOSC-EDEN/wp2-repo-harvester](https://github.com/EOSC-EDEN/wp2-repo-harvester) |
 | Fuseki to Elastic exporter | Builds the search index and serves the search API | [EOSC-EDEN/wp2-fuseki-to-elastic-exporter](https://github.com/EOSC-EDEN/wp2-fuseki-to-elastic-exporter) |
 | Service validator | Checks whether service endpoints answer | [EOSC-EDEN/wp2-service-validator](https://github.com/EOSC-EDEN/wp2-service-validator) |

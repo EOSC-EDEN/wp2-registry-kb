@@ -1,0 +1,61 @@
+# The services developed in EOSC EDEN. Each is a dcat:DataService and an
+# edenkb:EdenService; docs/reference/knowledge-base.md lists the properties.
+
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix edenkb: <https://w3id.org/eosc-eden/kb#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix schema: <http://schema.org/> .
+@prefix servicetype: <https://w3id.org/eosc-eden/kb/service-types#> .
+@prefix trsp: <https://w3id.org/trsp/> .
+
+<https://w3id.org/eosc-eden/kb/services#data-quality>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "Data Quality Service" ;
+    dct:description "Assesses contextual data quality against configurable rules, returning detailed results to support decisions on data suitability for preservation or reuse, with both on-demand and scheduled evaluations." ;
+    dct:type servicetype:data-quality, trsp:typeAssessment ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/wp2-data-quality-service> .
+
+<https://w3id.org/eosc-eden/kb/services#file-format-identification>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "File Format Identification Service" ;
+    dct:description "Identifies and reports the format and version of ingested files using technical analysis tools (e.g. DROID, ExifTool), enabling appropriate preservation strategies and linking results to format registries such as PRONOM." ;
+    dct:type servicetype:file-format-identification, trsp:typeFileFormatIdentification ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/eden-ffis> .
+
+<https://w3id.org/eosc-eden/kb/services#interoperable-fair-assessment>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "Interoperable FAIR Assessment Service" ;
+    dct:description "Assesses the FAIRness of data and metadata with existing FAIR assessment tools." ;
+    dct:type trsp:typeFAIRAssessment .
+
+<https://w3id.org/eosc-eden/kb/services#license-facade>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "License Facade Service" ;
+    dct:description "A facade API Service that provides a URI-referenced list of licences." ;
+    dct:type servicetype:license-facade, trsp:typePolicyLicenceRegistry ;
+    foaf:page <https://eosc-eden.github.io/license-facade-service/> ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/license-facade-service> .
+
+<https://w3id.org/eosc-eden/kb/services#metadata-extraction>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "Metadata Extraction Service" ;
+    dct:description "Extracts and harmonizes technical metadata from files using multiple tools, mapping outputs to standardized formats (e.g. MIX, audioMD) to support preservation planning, format transformation, and file repair." ;
+    dct:type servicetype:metadata-extraction ;
+    foaf:page <https://eosc-eden.github.io/metadata-extraction-service/> ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/metadata-extraction-service> .
+
+<https://w3id.org/eosc-eden/kb/services#metadata-transformation>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "Metadata Transformation Service" ;
+    dct:description "Transforms and repackages metadata and information packages between different formats and schemas to ensure interoperability across services." ;
+    dct:type servicetype:metadata-transformation, trsp:typeMetadataTransformation ;
+    foaf:page <https://eosc-eden.github.io/metadata-transformation-service/> ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/metadata-transformation-service> .
+
+<https://w3id.org/eosc-eden/kb/services#policy-classification>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "Policy Classification Service" ;
+    dct:description "A service which parses and classifies policy documents based on their written content and transfers the raw policy text into a standards-compliant, structured documents." ;
+    dct:type servicetype:policy-classification ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/wp2-policy-classification-service> .

@@ -21,7 +21,7 @@ The [repository harvester](https://github.com/EOSC-EDEN/wp2-repo-harvester) star
 
 ## Knowledge base
 
-The [knowledge base](../reference/knowledge-base.md) adds the definitions the registry needs on top of the harvested data: attributes, profiles, network memberships and the EOSC EDEN service types.
+The [knowledge base](../reference/knowledge-base.md) adds the definitions the registry needs on top of the harvested data: attributes, profiles, network memberships, the EOSC EDEN service types and the EOSC EDEN services.
 
 ## Indexing
 
