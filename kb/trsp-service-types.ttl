@@ -35,3 +35,9 @@ trsp:typePolicyLicenceRegistry
     skos:inScheme trsp:typeService ;
     skos:prefLabel "Policy and Licence Registries" ;
     skos:definition "A type of registry services characterised by policy and licence registries in the context of research infrastructure services." .
+
+trsp:typeMetadataHarvesting
+    a skos:Concept ;
+    skos:inScheme trsp:typeService ;
+    skos:prefLabel "Metadata Harvesting" ;
+    skos:definition "Retrieval of metadata records from one or more sources for aggregation, indexing, discovery, synchronisation, or reuse." .

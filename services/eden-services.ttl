@@ -59,3 +59,10 @@
     dct:description "A service which parses and classifies policy documents based on their written content and transfers the raw policy text into a standards-compliant, structured documents." ;
     dct:type servicetype:policy-classification ;
     schema:codeRepository <https://github.com/EOSC-EDEN/wp2-policy-classification-service> .
+
+<https://w3id.org/eosc-eden/kb/services#repository-harvester>
+    a dcat:DataService, edenkb:EdenService ;
+    dct:title "Repository Harvester" ;
+    dct:description "Collects repository attributes from registries and FAIRiCat linksets. Includes a reporting tool that shows what the harvester finds for a repository; it does not add the repository to the registry." ;
+    dct:type trsp:typeMetadataHarvesting ;
+    schema:codeRepository <https://github.com/EOSC-EDEN/wp2-repo-harvester> .
