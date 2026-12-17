@@ -11,6 +11,7 @@ The knowledge base is kept in [EOSC-EDEN/wp2-registry-kb](https://github.com/EOS
 | `kb/service-types.ttl` | `eden://kb/definitions` | The EOSC EDEN service types, with their specifications and Core Preservation Processes |
 | `kb/trsp-service-types.ttl` | `eden://kb/definitions` | The TRSP service types the EOSC EDEN services use, copied from the TRSP service type vocabulary |
 | `services/eden-services.ttl` | `eden://kb/services/eden-services` | The EOSC EDEN services |
+| `vocabs/cpp.ttl` | `eden://kb/vocabs/cpp` | The Core Preservation Processes vocabulary, copied from [EOSC-EDEN/wp1-cpp-skos](https://github.com/EOSC-EDEN/wp1-cpp-skos) |
 | `memberships/fidelis-network.ttl` | `eden://kb/memberships/fidelis-network` | Repositories assigned to the FIDELIS network profile |
 
 ## Schema
